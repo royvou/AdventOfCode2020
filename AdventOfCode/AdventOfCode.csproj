@@ -6,7 +6,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AoCHelper" Version="0.15.1" />
+    <PackageReference Include="AoCHelper" Version="5.0.0" />
   </ItemGroup>
 
   <PropertyGroup>
